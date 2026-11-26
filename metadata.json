@@ -1,0 +1,6 @@
+{
+  "name": "ClassSense Lab",
+  "description": "Real-time YOLO & Vision-Language Model inference testing workbench for intelligent classroom behavior monitoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
